@@ -29,7 +29,7 @@ A comprehensive web application for analyzing and comparing stocks across variou
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Node.js (v14 or higher)
+- Node.js 20 or later (required by the frontend); use a supported LTS release
 - MongoDB (local or Atlas connection)
 
 ### Installation
